@@ -1,0 +1,21 @@
+{
+ "name": "P3_dpo_ultrafeedback",
+ "seed": 42,
+ "method": "dpo",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "params": 502830976,
+ "trainable_params": 8798208,
+ "device": "cuda (precision=bfloat16, compile=yes)",
+ "dtype": "bfloat16",
+ "before_val_reward_acc": 0.5,
+ "before_val_reward_margin": 7.62939453125e-07,
+ "before_val_policy_prefers_chosen": 0.61,
+ "after_val_reward_acc": 0.73,
+ "after_val_reward_margin": 1.5563763761520386,
+ "after_val_policy_prefers_chosen": 0.61,
+ "steps": 100,
+ "train_time_sec": 926.7,
+ "peak_mem_mb": 1791.0,
+ "n_train_examples": 800,
+ "n_val_examples": 100
+}
