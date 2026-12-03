@@ -1,0 +1,23 @@
+2026-12-02:22:10:08 WARNING  [config.evaluate_config:337] --limit SHOULD ONLY BE USED FOR TESTING. REAL METRICS SHOULD NOT BE COMPUTED USING LIMIT.
+2026-12-02:22:10:19 INFO     [_cli.run:392] Selected Tasks: ['gsm8k']
+2026-12-02:22:10:21 INFO     [evaluator:214] Setting random seed to 1234 | Setting numpy seed to 1234 | Setting torch manual seed to 1234 | Setting fewshot manual seed to 1234
+2026-12-02:22:10:21 INFO     [evaluator:239] Initializing hf model, with arguments: {'pretrained': 'HuggingFaceTB/SmolLM2-360M', 'dtype': 'float32'}
+2026-12-02:22:10:22 INFO     [models.huggingface:289] Using device 'cuda'
+2026-12-02:22:10:24 INFO     [models.huggingface:582] Model parallel was set to False, max memory was not set, and device map was set to {'': 'cuda'}
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<00:44,  6.52it/s]Loading weights:  43%|████▎     | 124/290 [00:00<00:00, 596.29it/s]Loading weights:  69%|██████▉   | 201/290 [00:00<00:00, 651.53it/s]Loading weights:  94%|█████████▍| 274/290 [00:00<00:00, 679.55it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 608.20it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-02:22:10:27 INFO     [evaluator_utils:472] Selected tasks:
+2026-12-02:22:10:27 INFO     [evaluator_utils:506] Task: gsm8k (gsm8k/gsm8k.yaml)
+2026-12-02:22:10:27 INFO     [evaluator:314] gsm8k: Using gen_kwargs: {'until': ['Question:', '</s>', '<|im_end|>'], 'do_sample': False, 'temperature': 0.0}
+2026-12-02:22:10:27 WARNING  [evaluator:335] Overwriting default num_fewshot of gsm8k from 5 to 5
+2026-12-02:22:10:27 INFO     [api.task:312] Building contexts for gsm8k on rank 0...
+  0%|          | 0/100 [00:00<?, ?it/s] 18%|█▊        | 18/100 [00:00<00:00, 174.12it/s] 38%|███▊      | 38/100 [00:00<00:00, 185.75it/s] 57%|█████▋    | 57/100 [00:00<00:00, 187.29it/s] 77%|███████▋  | 77/100 [00:00<00:00, 188.88it/s] 98%|█████████▊| 98/100 [00:00<00:00, 193.87it/s]100%|██████████| 100/100 [00:00<00:00, 190.48it/s]
+2026-12-02:22:10:28 INFO     [evaluator:589] Running generate_until requests
+Running generate_until requests:   0%|          | 0/100 [00:00<?, ?it/s]Running generate_until requests:   1%|          | 1/100 [00:14<24:19, 14.74s/it]Running generate_until requests:   9%|▉         | 9/100 [00:28<04:15,  2.81s/it]Running generate_until requests:  17%|█▋        | 17/100 [00:43<03:04,  2.22s/it]Running generate_until requests:  25%|██▌       | 25/100 [00:56<02:29,  2.00s/it]Running generate_until requests:  33%|███▎      | 33/100 [01:09<02:04,  1.86s/it]Running generate_until requests:  41%|████      | 41/100 [01:22<01:44,  1.77s/it]Running generate_until requests:  49%|████▉     | 49/100 [01:35<01:27,  1.71s/it]Running generate_until requests:  57%|█████▋    | 57/100 [01:48<01:12,  1.68s/it]Running generate_until requests:  65%|██████▌   | 65/100 [02:01<00:57,  1.65s/it]Running generate_until requests:  73%|███████▎  | 73/100 [02:09<00:39,  1.47s/it]Running generate_until requests:  81%|████████  | 81/100 [02:22<00:28,  1.51s/it]Running generate_until requests:  89%|████████▉ | 89/100 [02:35<00:16,  1.53s/it]Running generate_until requests:  97%|█████████▋| 97/100 [02:46<00:04,  1.48s/it]Running generate_until requests: 100%|██████████| 100/100 [02:46<00:00,  1.66s/it]
+2026-12-02:22:13:15 INFO     [loggers.evaluation_tracker:247] Saving results aggregated
+hf ({'pretrained': 'HuggingFaceTB/SmolLM2-360M', 'dtype': 'float32'}), gen_kwargs: ({}), limit: 100.0, num_fewshot: 5, batch_size: 8
+|Tasks|Version|     Filter     |n-shot|  Metric   |   |Value|   |Stderr|
+|-----|------:|----------------|-----:|-----------|---|----:|---|-----:|
+|gsm8k|      3|flexible-extract|     5|exact_match|↑  | 0.05|±  |0.0219|
+|     |       |strict-match    |     5|exact_match|↑  | 0.04|±  |0.0197|
+
