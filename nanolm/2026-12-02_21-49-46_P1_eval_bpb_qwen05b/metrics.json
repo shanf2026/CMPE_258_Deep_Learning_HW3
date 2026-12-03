@@ -1,0 +1,17 @@
+{
+ "name": "P1_eval_bpb_qwen05b",
+ "seed": 1337,
+ "method": "eval_bpb",
+ "model": "Qwen/Qwen2.5-0.5B",
+ "params": 494032768,
+ "trainable_params": 494032768,
+ "device": "cuda (precision=bfloat16, compile=yes)",
+ "dtype": "bfloat16",
+ "val_bpb": 0.9511365522922163,
+ "val_loss_per_token": 3.0096708430517656,
+ "eval_docs": 200,
+ "eval_bytes": 570218,
+ "eval_tokens": 124908,
+ "bytes_per_token": 4.565103916482531,
+ "eval_time_sec": 73.8
+}

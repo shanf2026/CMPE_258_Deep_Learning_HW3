@@ -1,0 +1,15 @@
+{
+ "name": "P1_eval_bpb_qwen05b",
+ "seed": 1337,
+ "date": "2026-12-02T21:47:59",
+ "git": {
+  "commit": "8418fc1bae85657190f11749483bf2e729b9702c",
+  "branch": "main",
+  "dirty": false
+ },
+ "host": "7212e6774aef",
+ "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+ "torch": "2.14.1+cu130",
+ "device": "cuda (precision=bfloat16, compile=yes)",
+ "command": "/content/DeepDataMiningLearning/DeepDataMiningLearning/llm/nanolm/finetune.py -c nanolm/configs/part2/P1_eval_bpb.yaml model.name=HuggingFaceTB/SmolLM2-135M"
+}
