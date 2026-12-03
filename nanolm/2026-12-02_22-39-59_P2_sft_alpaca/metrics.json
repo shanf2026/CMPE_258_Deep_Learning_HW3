@@ -1,0 +1,19 @@
+{
+ "name": "P2_sft_alpaca",
+ "seed": 42,
+ "method": "sft",
+ "model": "HuggingFaceTB/SmolLM2-360M",
+ "params": 363992000,
+ "trainable_params": 2170880,
+ "device": "cuda (precision=bfloat16, compile=yes)",
+ "dtype": "bfloat16",
+ "before_val_response_nll": 1.5563933984397784,
+ "before_val_response_ppl": 4.741688986196995,
+ "after_val_response_nll": 1.3215208066939417,
+ "after_val_response_ppl": 3.749118728736682,
+ "steps": 250,
+ "train_time_sec": 1358.8,
+ "peak_mem_mb": 1049.1,
+ "n_train_examples": 2000,
+ "n_val_examples": 100
+}
