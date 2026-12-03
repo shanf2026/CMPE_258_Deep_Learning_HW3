@@ -1,0 +1,36 @@
+2026-12-02:22:24:13 WARNING  [config.evaluate_config:337] --limit SHOULD ONLY BE USED FOR TESTING. REAL METRICS SHOULD NOT BE COMPUTED USING LIMIT.
+2026-12-02:22:24:24 INFO     [_cli.run:392] Selected Tasks: ['gsm8k']
+2026-12-02:22:24:26 INFO     [evaluator:214] Setting random seed to 1234 | Setting numpy seed to 1234 | Setting torch manual seed to 1234 | Setting fewshot manual seed to 1234
+2026-12-02:22:24:26 INFO     [evaluator:239] Initializing hf model, with arguments: {'pretrained': 'Qwen/Qwen2.5-0.5B', 'dtype': 'float32'}
+2026-12-02:22:24:27 INFO     [models.huggingface:289] Using device 'cuda'
+2026-12-02:22:24:28 INFO     [models.huggingface:582] Model parallel was set to False, max memory was not set, and device map was set to {'': 'cuda'}
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<02:35,  1.85it/s]Loading weights:  84%|████████▍ | 245/290 [00:00<00:00, 509.20it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 412.77it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-02:22:24:32 INFO     [evaluator_utils:472] Selected tasks:
+2026-12-02:22:24:32 INFO     [evaluator_utils:506] Task: gsm8k (gsm8k/gsm8k.yaml)
+2026-12-02:22:24:32 INFO     [evaluator:314] gsm8k: Using gen_kwargs: {'until': ['Question:', '</s>', '<|im_end|>'], 'do_sample': False, 'temperature': 0.0}
+2026-12-02:22:24:32 WARNING  [evaluator:335] Overwriting default num_fewshot of gsm8k from 5 to 5
+2026-12-02:22:24:32 INFO     [api.task:312] Building contexts for gsm8k on rank 0...
+  0%|          | 0/100 [00:00<?, ?it/s] 21%|██        | 21/100 [00:00<00:00, 201.51it/s] 42%|████▏     | 42/100 [00:00<00:00, 202.33it/s] 63%|██████▎   | 63/100 [00:00<00:00, 204.96it/s] 85%|████████▌ | 85/100 [00:00<00:00, 207.25it/s]100%|██████████| 100/100 [00:00<00:00, 205.64it/s]
+2026-12-02:22:24:33 INFO     [evaluator:589] Running generate_until requests
+Running generate_until requests:   0%|          | 0/100 [00:00<?, ?it/s][transformers] Both `max_new_tokens` (=2048) and `max_length`(=1648) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+Running generate_until requests:   1%|          | 1/100 [01:24<2:18:53, 84.17s/it][transformers] Both `max_new_tokens` (=2048) and `max_length`(=1494) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+Running generate_until requests:   9%|▉         | 9/100 [01:48<14:25,  9.51s/it]  [transformers] Both `max_new_tokens` (=2048) and `max_length`(=1413) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+Running generate_until requests:  17%|█▋        | 17/100 [03:08<13:37,  9.85s/it][transformers] Both `max_new_tokens` (=2048) and `max_length`(=1349) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+Running generate_until requests:  25%|██▌       | 25/100 [04:29<12:26,  9.95s/it][transformers] Both `max_new_tokens` (=2048) and `max_length`(=1324) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+Running generate_until requests:  33%|███▎      | 33/100 [05:49<11:08,  9.97s/it][transformers] Both `max_new_tokens` (=2048) and `max_length`(=1302) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+Running generate_until requests:  41%|████      | 41/100 [06:02<06:51,  6.97s/it][transformers] Both `max_new_tokens` (=2048) and `max_length`(=1259) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+Running generate_until requests:  49%|████▉     | 49/100 [07:21<06:45,  7.96s/it][transformers] Both `max_new_tokens` (=2048) and `max_length`(=1231) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+Running generate_until requests:  57%|█████▋    | 57/100 [07:28<04:04,  5.68s/it][transformers] Both `max_new_tokens` (=2048) and `max_length`(=1206) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+Running generate_until requests:  65%|██████▌   | 65/100 [08:47<04:04,  7.00s/it][transformers] Both `max_new_tokens` (=2048) and `max_length`(=1164) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+Running generate_until requests:  73%|███████▎  | 73/100 [10:05<03:32,  7.87s/it][transformers] Both `max_new_tokens` (=2048) and `max_length`(=1126) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+Running generate_until requests:  81%|████████  | 81/100 [11:23<02:40,  8.45s/it][transformers] Both `max_new_tokens` (=2048) and `max_length`(=1079) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+Running generate_until requests:  89%|████████▉ | 89/100 [12:41<01:37,  8.83s/it][transformers] Both `max_new_tokens` (=2048) and `max_length`(=1048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+Running generate_until requests:  97%|█████████▋| 97/100 [12:57<00:20,  6.74s/it]Running generate_until requests: 100%|██████████| 100/100 [12:57<00:00,  7.77s/it]
+2026-12-02:22:37:31 INFO     [loggers.evaluation_tracker:247] Saving results aggregated
+hf ({'pretrained': 'Qwen/Qwen2.5-0.5B', 'dtype': 'float32'}), gen_kwargs: ({}), limit: 100.0, num_fewshot: 5, batch_size: 8
+|Tasks|Version|     Filter     |n-shot|  Metric   |   |Value|   |Stderr|
+|-----|------:|----------------|-----:|-----------|---|----:|---|-----:|
+|gsm8k|      3|flexible-extract|     5|exact_match|↑  | 0.34|±  |0.0476|
+|     |       |strict-match    |     5|exact_match|↑  | 0.33|±  |0.0473|
+
