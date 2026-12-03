@@ -1,0 +1,15 @@
+{
+ "name": "P3_dpo_ultrafeedback",
+ "seed": 42,
+ "date": "2026-12-03T03:16:23",
+ "git": {
+  "commit": "8418fc1bae85657190f11749483bf2e729b9702c",
+  "branch": "main",
+  "dirty": false
+ },
+ "host": "bf622f730df4",
+ "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+ "torch": "2.11.0+cu130",
+ "device": "cuda (precision=bfloat16, compile=yes)",
+ "command": "/kaggle/working/DeepDataMiningLearning/DeepDataMiningLearning/llm/nanolm/finetune.py -c nanolm/configs/part2/P3_dpo.yaml train.dpo_beta=0.1 seed=42"
+}
