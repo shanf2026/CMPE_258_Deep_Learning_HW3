@@ -1,0 +1,5 @@
+{"step": 50, "val_response_nll": 1.353663540554002, "val_response_ppl": 3.8715832834785724}
+{"step": 100, "val_response_nll": 1.3319422221217154, "val_response_ppl": 3.7883941497750384}
+{"step": 150, "val_response_nll": 1.3259336712757561, "val_response_ppl": 3.765699639738006}
+{"step": 200, "val_response_nll": 1.3231700283091479, "val_response_ppl": 3.7553069578600735}
+{"step": 250, "val_response_nll": 1.322651670227193, "val_response_ppl": 3.753360868577375}
